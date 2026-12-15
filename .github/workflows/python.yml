@@ -20,8 +20,12 @@ jobs:
           python-version: '3.11'
       - name: Install dependencies
         run: pip install -r requirements.txt
-      - name: Generate charts and run tasks
+      - name: Run laboratory 17
         run: python main.py
+      - name: Run laboratory 16
+        run: python lab16_api.py
+      - name: Run laboratory 15
+        run: python lab15_matplotlib.py
       - name: Commit generated PNG charts
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         run: |
